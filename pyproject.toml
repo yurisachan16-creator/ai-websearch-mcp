@@ -45,6 +45,11 @@ dev = [
 [project.scripts]
 ai-websearch-mcp = "ai_websearch_mcp.cli:main"
 
+[project.urls]
+Documentation = "https://github.com/yurisachan16-creator/ai-websearch-mcp#readme"
+Issues = "https://github.com/yurisachan16-creator/ai-websearch-mcp/issues"
+Repository = "https://github.com/yurisachan16-creator/ai-websearch-mcp"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
