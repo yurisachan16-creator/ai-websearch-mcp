@@ -8,6 +8,22 @@ diagnostics.
 
 ## Quick Start
 
+From a local checkout:
+
+```bash
+uv run ai-websearch-mcp doctor
+uv run ai-websearch-mcp serve
+```
+
+From a downloaded release wheel:
+
+```bash
+uv tool install ./ai_websearch_mcp-0.1.0-py3-none-any.whl
+ai-websearch-mcp doctor
+```
+
+After PyPI publication:
+
 ```bash
 uvx ai-websearch-mcp doctor
 ```
@@ -23,13 +39,13 @@ export TAVILY_API_KEY="..."
 Run a one-off search:
 
 ```bash
-uvx ai-websearch-mcp search "latest MCP Python SDK docs" --provider brave
+ai-websearch-mcp search "latest MCP Python SDK docs" --provider brave
 ```
 
 Run as an MCP stdio server:
 
 ```bash
-uvx ai-websearch-mcp serve
+ai-websearch-mcp serve
 ```
 
 ## MCP Tools
@@ -83,3 +99,9 @@ uv sync --extra dev
 uv run --extra dev pytest
 uv run ai-websearch-mcp doctor
 ```
+
+## Release Status
+
+`v0.1.0` is an alpha release. The MCP interface, provider diagnostics, and native
+fetch path are verified. Real search requires provider credentials, and answer
+provider depth is still evolving.
