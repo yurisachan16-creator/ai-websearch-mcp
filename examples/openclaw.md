@@ -14,9 +14,9 @@ Expected OpenClaw mapping:
 
 | OpenClaw tool | MCP tool |
 | --- | --- |
-| `web_search` | `web_search_tool` |
-| `fetch_page` / `extract_article` | `web_fetch_tool` |
-| future cited answer tool | `web_answer_tool` |
+| `web_search` | `web_search` |
+| `fetch_page` / `extract_article` | `web_fetch` |
+| future cited answer tool | `web_answer` |
 
 Keep provider credentials outside Discord-visible logs. Pass keys through the bridge
 environment, not through chat commands.
