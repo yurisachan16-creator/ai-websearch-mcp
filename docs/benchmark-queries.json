@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mcp-python-docs",
+    "query": "MCP Python SDK FastMCP stdio documentation",
+    "category": "official-docs",
+    "language": "en"
+  },
+  {
+    "id": "claude-code-agent-loop-cn",
+    "query": "Claude Code Agent Loop 源码解析 queryLoop",
+    "category": "chinese-blog",
+    "language": "zh"
+  },
+  {
+    "id": "brave-search-api-pricing",
+    "query": "Brave Search API pricing AI plans",
+    "category": "pricing",
+    "language": "en"
+  },
+  {
+    "id": "bing-api-retirement",
+    "query": "Bing Search APIs retired August 11 2025 Microsoft Learn",
+    "category": "current-status",
+    "language": "en"
+  },
+  {
+    "id": "openclaw-web-search",
+    "query": "OpenClaw web_search tool provider configuration",
+    "category": "agent-tooling",
+    "language": "en"
+  },
+  {
+    "id": "mcp-server-chinese",
+    "query": "MCP server Python 教程 Agent 工具",
+    "category": "chinese-docs",
+    "language": "zh"
+  },
+  {
+    "id": "exa-docs-search",
+    "query": "Exa API search contents highlights documentation",
+    "category": "provider-docs",
+    "language": "en"
+  },
+  {
+    "id": "searxng-json-api",
+    "query": "SearXNG JSON API format=json search endpoint",
+    "category": "self-hosted",
+    "language": "en"
+  },
+  {
+    "id": "firecrawl-scrape",
+    "query": "Firecrawl v2 scrape API markdown documentation",
+    "category": "fetch",
+    "language": "en"
+  },
+  {
+    "id": "ai-websearch-cn",
+    "query": "AI WebSearch 工具 横评 Tavily Exa Brave",
+    "category": "comparison",
+    "language": "zh"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai-websearch": {
+      "command": "uvx",
+      "args": ["ai-websearch-mcp", "serve"],
+      "env": {
+        "TAVILY_API_KEY": "your-key"
+      }
+    }
+  }
+}

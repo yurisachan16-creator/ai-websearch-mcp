@@ -1,0 +1,25 @@
+default_search_provider = "auto"
+default_fetch_provider = "auto"
+default_answer_provider = "auto"
+request_timeout_seconds = 15
+max_download_bytes = 2000000
+
+[providers.brave]
+enabled = true
+api_key = ""
+
+[providers.tavily]
+enabled = true
+api_key = ""
+
+[providers.exa]
+enabled = true
+api_key = ""
+
+[providers.firecrawl]
+enabled = true
+api_key = ""
+
+[providers.searxng]
+enabled = true
+base_url = "http://localhost:8080"
