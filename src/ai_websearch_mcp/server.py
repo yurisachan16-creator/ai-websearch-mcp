@@ -11,7 +11,7 @@ from ai_websearch_mcp.tools import provider_status, web_answer, web_fetch, web_s
 mcp = FastMCP("ai-websearch-mcp")
 
 
-@mcp.tool()
+@mcp.tool(name="web_search")
 async def web_search_tool(
     query: str,
     provider: str = "auto",
@@ -31,7 +31,7 @@ async def web_search_tool(
     )
 
 
-@mcp.tool()
+@mcp.tool(name="web_fetch")
 async def web_fetch_tool(
     urls: List[str],
     provider: str = "auto",
@@ -42,7 +42,7 @@ async def web_fetch_tool(
     return await web_fetch(urls, provider=provider, max_chars=max_chars, render_js=render_js)
 
 
-@mcp.tool()
+@mcp.tool(name="web_answer")
 async def web_answer_tool(
     query: str,
     provider: str = "auto",
@@ -58,7 +58,7 @@ async def web_answer_tool(
     )
 
 
-@mcp.tool()
+@mcp.tool(name="provider_status")
 async def provider_status_tool(include_live_check: bool = False) -> dict:
     """Report provider tiers, capabilities, and missing configuration."""
     return await provider_status(include_live_check=include_live_check)
@@ -66,4 +66,3 @@ async def provider_status_tool(include_live_check: bool = False) -> dict:
 
 def run_stdio() -> None:
     mcp.run(transport="stdio")
-

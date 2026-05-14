@@ -4,6 +4,7 @@ from ai_websearch_mcp.config import AppConfig, ProviderConfig
 from ai_websearch_mcp.models import AnswerWithCitations, FetchedDocument, SearchResult, ToolError
 from ai_websearch_mcp.providers.base import BaseProvider, ProviderCapability
 from ai_websearch_mcp.providers.registry import ProviderRegistry
+from ai_websearch_mcp.server import mcp
 from ai_websearch_mcp.tools import web_answer, web_fetch, web_search
 
 
@@ -66,6 +67,18 @@ class FullProvider(BaseProvider):
             provider=self.name,
             search_results=[],
         )
+
+
+@pytest.mark.asyncio
+async def test_mcp_exposes_clean_tool_names():
+    tools = await mcp.list_tools()
+
+    assert [tool.name for tool in tools] == [
+        "web_search",
+        "web_fetch",
+        "web_answer",
+        "provider_status",
+    ]
 
 
 @pytest.mark.asyncio
